@@ -1,0 +1,1 @@
+We have created various ADRs and they are stored in the `docs/adrs` folder.
