@@ -1,0 +1,1 @@
+To streamline the issue creation process, we have added a template for our issues. Our general ticket template is a concise yet descriptive way to describe the issue and steps needed to address it. Templates can be added or updated in the `.github/ISSUE_TEMPLATE` folder.
