@@ -7,5 +7,6 @@ Here are some helpful pages:
 - [[How to Make an Issue|How to Make an Issue]]
 - [[Branching Strategy|Branching Strategy]]
 - [[ADRs|ADRs]]
+- [[Documentation|Documentation]]
 
 
