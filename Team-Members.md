@@ -1,5 +1,5 @@
 ## Team Leads
-Mihir Gupta - Hello! I'm a third year computer science major in Warren. My interests in software include backend development and artificial intelligence. In my free time, I like to play with my dog, watch sports, and travel!
+Mihir Gupta - Hello! I'm a third year computer science major in Warren. My interests in software include backend development and artificial intelligence. In my free time, I like to play with my dog, cook, watch sports, and travel!
 
 Logan Ramos - Hi I'm Logan! I am a third year math-cs major obsessed with everything data related. Probably skating or entertaining my two cats.
 
