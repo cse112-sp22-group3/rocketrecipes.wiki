@@ -6,7 +6,7 @@ Logan Ramos - [insert]
 ## Team Members
 Angie Thai - [insert]
 
-Dennis Zhao - Hi, I am fourth year computer science major at UCSD. My interests are deep reinforcement learning, self-supervised learning, operating system, database and XML languages. 
+Dennis Zhao - Hi, I am fourth year computer science major at UCSD. My interests are deep reinforcement learning, self-supervised learning, operating system, database and XML languages. I am the guy got yelled at stop trolling even though I am playing my best. 
 
 Serina Khanna - I'm Serina and I'm a third-year Math-CS person. I'm probably gonna sell my soul to the corporate world at some point, but I like working on mobile apps ;3
 
