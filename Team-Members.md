@@ -14,7 +14,7 @@ William Simpson - I’m William, and outside of being a CS student, I spend more
 
 Luis Ramos-Castillo - I am Luis fourth year computer science major. One thing I like to do on my free time is trade equity and options. I also have an electric skate board that I have ridden over 1500+ miles.
 
-Sam Martinelli - [insert]
+Sam Martinelli - I'm Sam I’m a 3rd year cs major and I love fishing
 
 Vanessa Chen - Hi I'm Vanessa :~D I'm a third year Math-CS major who enjoys wasting her time playing games and cooking food instead of studying. I also like to speedrun Minesweeper and Tetris ^__^
 
