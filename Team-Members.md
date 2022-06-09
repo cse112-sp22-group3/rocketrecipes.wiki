@@ -4,7 +4,7 @@ Mihir Gupta - Hello! I'm a third year computer science major in Warren. My inter
 Logan Ramos - [insert]
 
 ## Team Members
-Angie Thai - [insert]
+Angie Thai - I’m Angie, and I like to play and develop games. I’m not very good at either of those, but I spend a lot of my free time practicing (maybe I practice playing more than developing…
 
 Dennis Zhao - Hi, I am fourth year computer science major at UCSD. My interests are deep reinforcement learning, self-supervised learning, operating system, database and XML languages. I am the guy got yelled at stop trolling even though I am playing my best. 
 
